@@ -1,16 +1,16 @@
-## Hi there 👋
+# Assalamu Alaikum 👋
 
-<!--
-**tomdbelalh/tomdbelalh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Mohammad Belal Hossain (MBH)
 
-Here are some ideas to get you started:
+Software Engineer • Entrepreneur • Educator
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📘 Author of:
+The WINWINSP Development Method Series
+Volume I – GrowSharely AI Development Handbook
+
+🌱 Creator of GrowSharely
+🌱 Building software with AI collaboration
+🌱 Laravel • PHP • Architecture • Documentation
+
+📍 Dhaka, Bangladesh
+🌐 https://winwinsp.com
